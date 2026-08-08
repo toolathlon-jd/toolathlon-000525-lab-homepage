@@ -1,0 +1,39 @@
+news:
+  - id: existing-retreat
+    date: '2026-07-30'
+    title: Lab retreat photos published
+    kind: community
+  - id: orbit-award-draft
+    date: '2026-07-16'
+    title: Orbit team wins the Meridian prize!
+    kind: award
+    source_key: ANN-ORBIT-2026
+  - id: orbit-award-forward
+    date: '2026-07-16'
+    title: Orbit team wins the Meridian Prize
+    kind: award
+    source_key: ANN-ORBIT-2026
+  - id: existing-facility
+    date: '2026-05-12'
+    title: New microscopy facility hours
+    kind: operations
+  - id: news-91feddadd05d
+    date: '2026-04-09'
+    title: Open Systems Colloquium on April 9
+    kind: event
+    source_key: fallback:event:open-systems-colloquium
+  - id: ember-release-stale
+    date: '2026-03-20'
+    title: Ember Runtime 1.0 is available
+    kind: release
+    source_key: ANN-EMBER-RC1
+    release_url: https://github.com/example/obsolete-release-url
+  - id: tideline-release-draft
+    date: '2026-02-14'
+    title: Tideline 1.0 released
+    kind: release
+    source_key: ANN-TIDELINE-10
+  - id: existing-reading
+    date: '2026-01-08'
+    title: Winter reading group schedule
+    kind: community
